@@ -1,0 +1,191 @@
+{
+  "event": {
+    "id": "fe-summit-2026",
+    "name": "Frontend Engineering Summit 2026",
+    "date": "2026-11-14",
+    "startTime": "09:00",
+    "endTime": "17:30",
+    "venue": "Nile Tech Hub, Cairo",
+    "description": "A one-day conference focused on modern frontend engineering, product development, performance, and scalable web applications."
+  },
+  "speakers": [
+    {
+      "id": 1,
+      "name": "Omar Hassan",
+      "role": "Staff Frontend Engineer",
+      "company": "Nova Labs",
+      "session": "Building Frontends That Scale"
+    },
+    {
+      "id": 2,
+      "name": "Sara Adel",
+      "role": "Product Engineer",
+      "company": "Orbit",
+      "session": "From UI Requirements to Product Decisions"
+    },
+    {
+      "id": 3,
+      "name": "Youssef Samir",
+      "role": "Web Performance Engineer",
+      "company": "Velocity",
+      "session": "Performance Beyond Lighthouse Scores"
+    },
+    {
+      "id": 4,
+      "name": "Laila Mansour",
+      "role": "Design Systems Lead",
+      "company": "Northstar",
+      "session": "Design Systems That Developers Actually Use"
+    },
+    {
+      "id": 5,
+      "name": "Hussein Farag",
+      "role": "Engineering Manager",
+      "company": "Atlas Cloud",
+      "session": "Frontend Delivery Without Chaos"
+    },
+    {
+      "id": 6,
+      "name": "Mona Nader",
+      "role": "Accessibility Specialist",
+      "company": "Inclusive Web Co.",
+      "session": "Accessible Interfaces in Real Product Teams"
+    },
+    {
+      "id": 7,
+      "name": "Khaled Amin",
+      "role": "Senior Angular Engineer",
+      "company": "Helio Apps",
+      "session": "Scaling Angular Applications"
+    },
+    {
+      "id": 8,
+      "name": "Nadine Sherif",
+      "role": "React Consultant",
+      "company": "BrightLayer",
+      "session": "State Management Decisions in 2026"
+    },
+    {
+      "id": 9,
+      "name": "Tamer Ibrahim",
+      "role": "Frontend Platform Engineer",
+      "company": "CoreStack",
+      "session": "Internal Tooling for Faster Teams"
+    },
+    {
+      "id": 10,
+      "name": "Farida Salem",
+      "role": "QA Automation Engineer",
+      "company": "TestPilot",
+      "session": "Testing User Journeys That Matter"
+    }
+  ],
+  "ticketTypes": [
+    {
+      "id": "student",
+      "name": "Student",
+      "price": 350,
+      "description": "For currently enrolled students",
+      "benefits": ["Conference access", "Lunch", "Digital materials"]
+    },
+    {
+      "id": "standard",
+      "name": "Standard",
+      "price": 650,
+      "description": "Full conference access",
+      "benefits": [
+        "Conference access",
+        "Lunch",
+        "Digital materials",
+        "Networking session"
+      ]
+    },
+    {
+      "id": "vip",
+      "name": "VIP",
+      "price": 1100,
+      "description": "Premium conference experience",
+      "benefits": [
+        "Conference access",
+        "Lunch",
+        "Digital materials",
+        "Networking session",
+        "VIP seating",
+        "Speaker meetup"
+      ]
+    }
+  ],
+  "workshops": [
+    {
+      "id": "performance",
+      "name": "Frontend Performance Lab",
+      "price": 200,
+      "capacity": 25,
+      "availableSeats": 8
+    },
+    {
+      "id": "testing",
+      "name": "Practical Frontend Testing",
+      "price": 150,
+      "capacity": 30,
+      "availableSeats": 0
+    },
+    {
+      "id": "architecture",
+      "name": "Component Architecture Workshop",
+      "price": 250,
+      "capacity": 20,
+      "availableSeats": 3
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessible Forms Clinic",
+      "price": 180,
+      "capacity": 24,
+      "availableSeats": 6
+    },
+    {
+      "id": "design-systems",
+      "name": "Design Systems Implementation",
+      "price": 220,
+      "capacity": 22,
+      "availableSeats": 9
+    },
+    {
+      "id": "react-state",
+      "name": "React State Patterns",
+      "price": 210,
+      "capacity": 28,
+      "availableSeats": 12
+    },
+    {
+      "id": "angular-rxjs",
+      "name": "Angular and RxJS Workflows",
+      "price": 190,
+      "capacity": 20,
+      "availableSeats": 4
+    },
+    {
+      "id": "api-ui",
+      "name": "API-Driven UI Architecture",
+      "price": 240,
+      "capacity": 18,
+      "availableSeats": 0
+    },
+    {
+      "id": "deployment",
+      "name": "Frontend Deployment Checklist",
+      "price": 160,
+      "capacity": 30,
+      "availableSeats": 2
+    },
+    {
+      "id": "ux-writing",
+      "name": "UX Writing for Forms",
+      "price": 130,
+      "capacity": 26,
+      "availableSeats": 10
+    }
+  ],
+  "dietaryOptions": ["No preference", "Vegetarian", "Vegan", "Other"]
+}

@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+:root {
+  --border: rgba(226, 232, 240, 1);
+  --text: rgba(15, 23, 42, 1);
+  --muted: rgba(100, 116, 139, 1);
+  --primary: rgba(37, 99, 235, 1);
+}
