@@ -1,4 +1,3 @@
-// import "../src/Features/Header/Style/header.css"
 import '../Style/header.css';
 import dateIcon from '../Assets/Images/date.png';
 import locationIcon from '../Assets/Images/location.png';
