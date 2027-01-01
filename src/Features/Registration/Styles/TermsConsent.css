@@ -1,0 +1,18 @@
+.terms {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.terms span a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+@media (max-width: 600px) {
+  .card-info {
+    padding: 16px;
+  }
+  .terms span {
+    font-size: 12px;
+  }
+}

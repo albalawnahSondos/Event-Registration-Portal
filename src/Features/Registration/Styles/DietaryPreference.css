@@ -1,0 +1,72 @@
+.dietary-options {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 16px;
+}
+.dietary-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 12px;
+  font-size: 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.dietary-option:has(input:checked) {
+  border-color: var(--primary);
+  background: var(--primary-light);
+  color: var(--primary);
+}
+.dietary-details {
+  display: grid;
+  gap: 6px;
+  margin-top: 16px;
+  font-size: 14px;
+}
+.dietary-details input {
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.terms {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .dietary-options {
+    gap: 8px;
+  }
+  .dietary-option {
+    font-size: 13px;
+    padding: 9px 10px 12.5px 10px;
+  }
+}
+/* Mobile */
+@media (max-width: 600px) {
+  .dietary-options {
+    grid-template-columns: 1fr 1fr;
+  }
+  .crade-title {
+    font-size: 14px;
+  }
+  .dietary-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    font-size: 12px;
+  }
+  .dietary-details {
+    gap: 4px;
+    margin-top: 11px;
+    font-size: 13px;
+  }
+  .dietary-details input {
+    padding: 8px 12px;
+  }
+}

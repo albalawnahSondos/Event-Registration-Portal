@@ -1,0 +1,43 @@
+.card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+}
+
+.card-info .fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.field {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.full-width {
+  grid-column: 1 / -1;
+}
+.field input {
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.field input[aria-invalid='true'] {
+  border-color: rgba(220, 38, 38, 1);
+}
+.field-error {
+  font-size: 13px;
+  color: rgba(220, 38, 38, 1);
+}
+
+@media (max-width: 600px) {
+  .card-info .fields {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+}

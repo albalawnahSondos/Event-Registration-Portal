@@ -14,6 +14,6 @@ npm run dev
 ## Progress
 
 - [x] Event header (desktop, tablet, mobile)
-- [ ] Featured speakers
-- [ ] Registration form and validation
+- [x] Featured speakers
+- [x] Registration form and validation
 - [ ] Registration summary
