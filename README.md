@@ -16,4 +16,4 @@ npm run dev
 - [x] Event header (desktop, tablet, mobile)
 - [x] Featured speakers
 - [x] Registration form and validation
-- [ ] Registration summary
+- [x] Registration summary
