@@ -1,6 +1,7 @@
 .summary {
   font-size: 13px;
   position: sticky;
+  top: 16px;
 }
 .summary-header {
   display: flex;
